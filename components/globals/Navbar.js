@@ -49,9 +49,9 @@ export default function Navbar({ activePage = "home", onNavigate }) {
 
         <span
           onClick={() => handleLinkClick("home")}
-          className="absolute top-1/2 -translate-y-1/2 font-bold text-sm tracking-wider text-white select-none cursor-pointer hover:opacity-80 transition-opacity"
+          className="absolute top-1/2 -translate-y-1/2 font-bold text-base md:text-lg tracking-wider text-white select-none cursor-pointer hover:opacity-80 transition-opacity"
           style={{
-            left: "clamp(84px, 19.2vw, 292px)",
+            left: "clamp(76px, 14vw, 220px)",
             letterSpacing: "0.08em",
           }}
         >
